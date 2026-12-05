@@ -2,6 +2,10 @@
   "nota": "Orari dei post Instagram pubblicati da n8n (ora italiana). Lo aggiorna Claude quando carica i post.",
   "post": [
     {
+      "data_ora": "2026-12-05T22:00:00+01:00",
+      "titolo": "Post di prova «WorkTracker 1.0.18»"
+    },
+    {
       "data_ora": "2026-12-15T18:30:00+01:00",
       "titolo": "Carosello «Capire la busta paga» n. 1: conguaglio e tredicesima"
     },
