@@ -2,6 +2,30 @@
   "nota": "Orari dei post Instagram pubblicati da n8n (ora italiana). Lo aggiorna Claude quando carica i post.",
   "post": [
     {
+      "data_ora": "2026-12-15T18:30:00+01:00",
+      "titolo": "Carosello «Capire la busta paga» n. 1: conguaglio e tredicesima"
+    },
+    {
+      "data_ora": "2026-12-18T18:30:00+01:00",
+      "titolo": "«Quante ferie ti restano?»"
+    },
+    {
+      "data_ora": "2026-12-22T18:30:00+01:00",
+      "titolo": "«Cambi telefono? Le tue ore vengono con te»"
+    },
+    {
+      "data_ora": "2026-12-25T10:00:00+01:00",
+      "titolo": "«Buon Natale»"
+    },
+    {
+      "data_ora": "2026-12-29T18:30:00+01:00",
+      "titolo": "Carosello «Chiudi l'anno con i conti in ordine»"
+    },
+    {
+      "data_ora": "2026-12-31T12:00:00+01:00",
+      "titolo": "«Buon anno»"
+    },
+    {
       "data_ora": "2026-12-05T21:31:00+01:00",
       "titolo": "PROVA avviso (nessun post verrà pubblicato)"
     }
