@@ -1,0 +1,20 @@
+name: Avviso post Instagram
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+jobs:
+  avviso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            programma.json
+            .github/scripts
+      - run: python3 .github/scripts/avviso.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
