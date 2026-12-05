@@ -1,4 +1,9 @@
 {
   "nota": "Orari dei post Instagram pubblicati da n8n (ora italiana). Lo aggiorna Claude quando carica i post.",
-  "post": []
+  "post": [
+    {
+      "data_ora": "2026-12-05T21:05:00+01:00",
+      "titolo": "PROVA avviso (nessun post verrà pubblicato)"
+    }
+  ]
 }
